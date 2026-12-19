@@ -1,0 +1,6 @@
+reports/
+*.csv
+.env
+*.pfx
+*.pem
+*.key
